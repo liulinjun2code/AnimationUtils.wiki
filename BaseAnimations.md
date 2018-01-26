@@ -1,6 +1,6 @@
 Welcome to the AnimationUtils wiki!
 
-AnimationUtils 是基于CoreAnimation框架，结合链式编程思想正好的动画工具库。
+AnimationUtils 是基于CoreAnimation框架，结合链式编程思想整合的动画工具库。将基本动画（位移、透明度、缩放、旋转、贝塞尔路径）封装成一个个独立的方法，通过链式编程自由组合，方便实现复杂类型的动画。
 
 # 主要文件
 
@@ -18,3 +18,10 @@ AnimationUtils 是基于CoreAnimation框架，结合链式编程思想正好的�
         }
 
 # 基本动画
+
+* 位移动画
+
+            let point = RKPoint(fromPoint: self.testView.layer.position, toPoint: CGPoint(x: 100, y: 400))
+            let _ = animation.toPoint(point: point, duration: 4.0)
+
+* 透明度
